@@ -1,0 +1,142 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #121212;
+    color: white;
+}
+
+header {
+    background: #1f1f1f;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+.hero {
+    text-align: center;
+    padding: 50px;
+}
+
+button {
+    padding: 10px 20px;
+    background: orange;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: red;
+}
+
+.skill {
+    background: gray;
+    margin: 10px;
+    padding: 10px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px;
+    background: blue;
+    color: white;
+    margin: 5px;
+    text-decoration: none;
+}
+.card {
+    background: #1f1f1f;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+.contact {
+    text-align: center;
+    padding: 30px;
+}
+
+.contact-box {
+    background: #1f1f1f;
+    padding: 15px;
+    margin: 15px auto;
+    width: 300px;
+    border-radius: 10px;
+}
+
+.buttons {
+    margin: 15px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 15px;
+    margin: 5px;
+    background: #00adb5;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background: #007b83;
+}
+
+input, textarea {
+    width: 250px;
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+}
+
+button {
+    background: orange;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: red;
+}
+.navbar {
+    margin-top: 10px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: white;
+    background: #00adb5;
+    padding: 8px 15px;
+    margin: 5px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    background: #007b83;
+}
+html {
+    scroll-behavior: smooth;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 10px #00adb5;
+}
+@media(max-width: 600px) {
+    body {
+        text-align: center;
+    }
+
+    .contact-box {
+        width: 90%;
+    }
+}
